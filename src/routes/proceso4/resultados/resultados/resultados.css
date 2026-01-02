@@ -1,0 +1,109 @@
+.proceso4-resultados-box{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    top: 15%;
+    left: 50%;
+    bottom: 25%;
+    border-radius: 5px;
+    transform: translateX(-50%);
+    z-index: 1;
+}
+
+.proceso4-resultados-title{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--color-003b14);
+    margin-bottom: 18px;
+}
+
+.proceso4-resultados-mid{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+}
+
+.proceso-resultados-caprinos, .proceso-resultados-ovinos{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    width: 44vw;
+    height: 62vh;
+    margin: 10px;
+    background-color: var(--color-e8f7e8);
+    box-shadow: 0 0 20px rgba(0,0,0,0.35);
+    border-radius: 20px;
+}
+
+.proceso-resultados-caprinos-supremos, .proceso-resultados-ovinos-supremos{
+    width: 25vw;
+}
+
+.card-vote-title{
+    height: 4vh;
+    width: 27vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-vote-content{
+    width: 20vw;
+    height: 53vh;
+}
+
+.vote-row{
+    display: flex;
+    justify-content: center;
+    margin: 12px;
+    background-color: var(--color-dark-text);
+    box-shadow: 0 0 10px rgba(0,0,0,0.35);
+    padding: 12px;
+    border-radius: 10px;
+}
+
+.vote-row-info{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.icon-vote{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 5.7rem;
+    font-size: 2rem;
+    color: var(--color-003b14);
+}
+
+
+.cards-box-sex-order{
+    display: flex;
+
+}
+
+.card-vote-content > h3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 18px;
+}
+
+.card-vote-content > p{
+    margin-top: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.resultados-title-light{
+    color: var(--color-003b14);
+}
+
+.resultados-title-dark{
+    color: var(--color-e8f7e8);
+}

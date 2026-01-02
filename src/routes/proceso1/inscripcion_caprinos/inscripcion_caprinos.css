@@ -1,0 +1,43 @@
+.proceso1-box-animales{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    top: 10%;
+    left: 50%;
+    bottom: 15%;
+    border-radius: 5px;
+    transform: translateX(-50%);
+    z-index: 1;
+}
+
+
+.proceso1-form-animales{
+    display: flex;
+    flex-direction: column;
+    width: 70vw;
+    height: 50vh;
+    margin: 0 auto;
+    z-index: 1;
+    padding: 1rem;
+    border-radius: 20px;
+    margin-bottom: 2rem;
+    background-color: #c1e4c1;
+}
+
+
+.proceso1-form-raza{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    width: 70vw;
+    height: 15vh;
+    margin: 0 auto;
+    padding: 1rem;
+    border-radius: 20px;
+    background-color: #c1e4c1;
+}
+
+.proceso1-form-line5 > button{
+    margin-bottom: 8px;
+}

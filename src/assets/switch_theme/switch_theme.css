@@ -1,0 +1,35 @@
+.unchecked-handle-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  font-size: 22px;
+  color: #003b14; /* Color morado para la luna en modo claro */
+}
+
+.checked-handle-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  color: #d4eed4; /* Color morado para el sol en modo oscuro */
+  font-size: 22px;
+}
+
+.checked-icon {
+  color: #003b14; /* Color morado para el sol en modo oscuro */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  font-size: 24px;
+}
+
+.unchecked-icon {
+  color: #d4eed4; /* Color morado para la luna en modo claro */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  font-size: 24px;
+}

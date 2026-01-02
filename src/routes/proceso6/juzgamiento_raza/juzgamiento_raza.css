@@ -1,0 +1,24 @@
+.proceso4-box-mid{
+    display: flex;
+    flex-direction: row;
+}
+
+.proceso4-cards-animal-vote{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+.proceso4-mid-info{
+    display: flex;
+    flex-direction: row;
+}
+
+.proceso4-search{
+    margin: 2.5rem 0 2.5rem 0;
+}
+
+.card-judge-proceso4{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 3rem;
+}

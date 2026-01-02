@@ -1,0 +1,300 @@
+.proceso1-box{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    top: 20%;
+    left: 50%;
+    bottom: 25%;
+    border-radius: 5px;
+    transform: translateX(-50%);
+    z-index: 1;
+}
+
+.inicio-box{
+    position: absolute;
+    display: flex;
+    top: 17%;
+    left: 50%;
+    border-radius: 5px;
+    transform: translateX(-50%);
+    z-index: 1;
+}
+
+.procesos-bottom{
+    position: absolute;
+    bottom: 6%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1;
+    display: flex;
+    gap: 40px;
+}
+
+
+.proceso1-button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12px 24px;
+    width: 320px;
+    height: 60px;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.proceso1-button-raza{
+    height: 45px;
+}
+
+.proceso1-button-light{
+    background-color: var(--color-003b14);
+    color: var(--color-e8f7e8);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.proceso1-button-dark{
+    background-color: var(--color-e8f7e8);
+    color: var(--color-003b14);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.proceso1-button-light:hover{
+    background-color: #005a22;
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+}
+
+.proceso1-button-dark:hover{
+    background-color: #c1e4c1;
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.35);
+}
+
+.proceso1-title{
+    width: 80vw;
+    height: 10vh;
+    margin: 0 auto 1rem;
+    z-index: 2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.title-text{
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.title-text-light{
+    color: var(--color-003b14);
+}
+.title-text-dark{
+    color: var(--color-e8f7e8);
+}
+
+.proceso1-form{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 70vw;
+    height: autp;
+    margin: 0 auto;
+    z-index: 1;
+    background-color: #c1e4c1;
+    padding: 1rem;
+    flex: 1;
+    border-radius: 20px;
+}
+
+.proceso1-form-line4{
+    display: flex;
+    margin-top: 1%;
+}
+
+.proceso1-form-line2, 
+.proceso1-form-line3, 
+.proceso1-form-line1,
+.proceso1-form-line4,
+.proceso1-form-line5{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    justify-content: center;
+}
+
+.proceso1-form-line5{
+    flex-direction: column;
+}
+
+.proceso1-form-line4, .proceso1-form-line5{
+    margin-top: 2%;
+}
+
+.proceso1-nacimiento-input{
+    margin: 0 0 0 1%;
+}
+
+.proceso1-form-raza{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.proceso1-nacimiento-input{
+    display: flex;
+    width: 45%;
+    border: none;
+    border-radius: 20px;
+    height: 40px;
+    padding-left: 18px;
+}
+
+.proceso1-nombre-apellido-input, 
+.proceso1-ci-input, 
+.proceso1-telefono-input, 
+.proceso1-correo-input, 
+.proceso1-ubicacion-input{
+    margin: 12px;
+    height: 40px;
+    border: none;
+    border-radius: 20px;
+    padding-left: 18px;
+}
+
+.proceso1-tatuaje-input{
+    margin: 0 0 0 1.4%;
+    height: 40px;
+    width: 49%;
+    border: none;
+    border-radius: 20px;
+    padding-left: 18px;
+}
+
+.proceso1-raza-input{
+    margin-right: 1%;
+    height: 40px;
+    border: none;
+    border-radius: 20px;
+    padding-left: 18px;
+}
+
+.proceso1-inscripcion-input,
+.proceso1-arete-input{
+    margin: 2% 0 0 1%;
+    height: 40px;
+    border: none;
+    border-radius: 20px;
+    padding-left: 18px;
+}
+
+
+.proceso1-nombre-apellido-input, 
+.proceso1-ci-input, 
+.proceso1-telefono-input, 
+.proceso1-correo-input,
+.proceso1-inscripcion-input,
+.proceso1-arete-input,
+.proceso1-razas-input{
+    width: 48%;
+}
+
+.proceso1-nacimiento-input{
+    width: 49%;
+    margin-right: .5%;
+}
+
+.proceso1-ubicacion-input{
+    width: 98%;
+}
+
+.proceso1-raza-input{
+    width: 40%;
+}
+
+.button-registro{
+    margin-top: 2rem;
+}
+
+.dropdown{
+    position: relative;
+    user-select: none;
+}
+
+.dropdown-pais, 
+.dropdown-especie,
+.dropdown-expositor, 
+.dropdown-criador, 
+.dropdown-categoria, 
+.dropdown-sexo{
+    width: 48%;
+    margin: 2% 0% 0% 1%;
+}
+
+.dropdown-razas{
+    width: 48%;
+    margin: 0% 0% 0% 1%;
+}
+
+.dropdown .dropdown-btn{
+    padding: 15px 15px;
+    color: #707070;
+    display: flex;
+    border-radius: 20px;
+    background-color: #fff;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    height: 40px;
+    font-size: 13px;
+}
+
+.dropdown .dropdown-content{
+    position: absolute;
+    top: 110%;
+    left: 0;
+    padding: 8px;
+    border-radius: 12px;
+    background-color: rgb(241, 244, 248);
+    color: #333;
+    width: 100%;
+    max-height: 195px;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    z-index: 20;
+}
+
+.dropdown .dropdown-content .dropdown-item, .dropdown-btn{
+    font-size: 16px;
+    height: 3vh;
+    font-family: "Jost", sans-serif;
+}
+
+.dropdown .dropdown-content .dropdown-item{
+    padding: 10px;
+    cursor: pointer;
+    transition: all 0.2s;
+    transition: background 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 30px;
+    box-sizing: border-box;
+}
+
+.dropdown .dropdown-content .dropdown-item:hover{
+    background: var(--color-dark-text);
+    border-radius: 12px;
+}
+
+.dropdown .dropdown-content::-webkit-scrollbar {
+    width: 8px;
+}
+.dropdown .dropdown-content::-webkit-scrollbar-track {
+    background: transparent;
+}
+.dropdown .dropdown-content::-webkit-scrollbar-thumb {
+    background: rgba(0,0,0,0.18);
+    border-radius: 4px;
+}

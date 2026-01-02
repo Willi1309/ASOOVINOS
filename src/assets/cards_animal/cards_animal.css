@@ -1,0 +1,101 @@
+.card_animal_box{
+    width: 24rem;
+    height: 11rem;
+    margin: 14px;
+    border-radius: 20px;
+    background-color: var(--color-e8f7e8);
+    box-shadow: 0 0px 20px rgba(0,0,0,0.25);
+    transition: opacity 300ms ease, transform 300ms ease;
+    cursor: pointer;
+}
+
+.card-animal-header{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding-top: 12px;
+}
+
+.card_animal_box:hover{
+    transform: scale(1.07);
+}
+
+
+.card-animal-num-inscripcion{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-animal-puntuacion{
+    margin-left: 12px;
+}
+
+.card-animal-text-box{
+    background-color: var(--color-dark-text);
+    margin: 4px;
+    height: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: fit-content;
+    padding: 12px;
+    border-radius: 10px;
+}
+
+.card-animal-text-info{
+    display: grid;
+    grid-template-columns: 2fr 1.3fr;
+    margin: 4px 0 0 18px;
+}
+
+.swal2-popup {
+    display: flex;
+    align-items: center; 
+    justify-content: center; 
+    padding: 1.25rem;
+    box-sizing: border-box;
+}
+
+.swal2-alert-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-003b14);
+}
+
+.swal2-puntuacion{
+    display: flex;
+    flex-direction: column;
+    margin: 18px 0 18px 0;
+}
+
+.swal2-puntuacion > div{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 12px;
+}
+
+.swal2-puntuacion > div > input{
+    margin-left: 12px;
+    border-radius: 10px;
+    border: 1px solid var(--color-003b14);
+    padding-left: 8px;
+}
+
+.calificar-button{
+    border-radius: 10px;
+    border: none;
+    background-color: var(--color-003b14);
+    color: var(--color-e8f7e8);
+    font-weight: 700;
+    width: 8rem;
+    height: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}

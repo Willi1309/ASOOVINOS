@@ -1,0 +1,64 @@
+.selection-category-box{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.category-card{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 1.4rem;
+    width: 20rem;
+    height: 6rem;
+    background-color: var(--color-e8f7e8);
+    color: var(--color-003b14);
+    border: 1px solid var(--color-003b14);
+    box-shadow: 0 0 10px var(--color-003b14);
+    margin: 12px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: opacity 300ms ease, transform 300ms ease;
+}
+
+.category-card:hover{
+    transform: scale(1.07);
+}
+
+.proceso4-box-mid{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    margin-top: 5rem;
+}
+
+.card-judge{
+    margin-right: 4rem;
+}
+
+.subtitle-proceso4{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 3rem;
+    color: var(--color-003b14);
+    font-weight: bold;
+}
+
+.juez-text-light{
+    color: var(--color-003b14);
+}
+
+.juez-text-dark{
+    color: var(--color-e8f7e8);
+}
+
+@media screen and (max-width: 1600px){
+    .subtitle-proceso4{
+        margin-top: 2.5rem;
+    }
+    .proceso4-box-mid{
+        margin-top: 3rem;
+    }
+}

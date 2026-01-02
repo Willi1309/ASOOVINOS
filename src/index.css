@@ -1,0 +1,115 @@
+:root{
+	--color-003b14: #003b14;
+	--color-e8f7e8: #e8f7e8;
+	--color-dark-bg: #000e05;
+	--color-dark-text: #b7e9b7;
+	--backgrond-003311-000e05: radial-gradient(circle, #003311, #000e05);
+	--background-b7e9b7-e8f7e8: radial-gradient(circle, #b7e9b7, #e8f7e8)
+}
+
+*{
+	margin: 0;
+	padding: 0;
+	text-decoration: none;
+	list-style: none;
+	box-sizing: border-box;
+    user-select: none;
+    font-family: montserrat, sans-serif;
+}
+
+body{
+    overflow: hidden;
+}
+
+input, select, textarea{
+    outline: none;
+}
+
+.principal{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    overflow: hidden;
+    z-index: 0;
+}
+
+.principal::before,
+.principal::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    transition: opacity 600ms ease, transform 600ms ease;
+    z-index: -1;
+    pointer-events: none;
+    transform: scale(1.02);
+    opacity: 0;
+}
+
+.principal.principal-dark::before{
+    opacity: 1;
+    transform: scale(1);
+}
+.principal.principal-light::after{
+    opacity: 1;
+    transform: scale(1);
+}
+
+.principal::before{
+    background: var(--backgrond-003311-000e05);
+}
+
+.principal::after{
+    background: var(--background-b7e9b7-e8f7e8);
+}
+
+.principal-dark{
+    background: var(--backgrond-003311-000e05);
+}
+
+.principal-light{
+    background: var(--background-b7e9b7-e8f7e8);
+}
+
+.header{
+    width: 70%;
+    height: 7vh;
+    position: absolute;
+    top: 3px;
+    left: 15%;
+    z-index: 1;
+}
+
+.proceso2-box, .proceso3-box, .proceso4-box{
+    position: absolute;
+    display: flex;
+    top: 17%;
+    left: 50%;
+    bottom: 25%;
+    border-radius: 5px;
+    transform: translateX(-50%);
+    z-index: 1;
+}
+
+.page-text {
+    margin-left: 24px;
+}
+
+.page-text-dark{
+    color: var(--color-e8f7e8);
+}
+
+.text-table{
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.text-table-light{
+    color: var(--color-003b14);
+}
+
+.text-table-dark{
+    color: var(--color-e8f7e8);
+}

@@ -1,0 +1,49 @@
+.card-container{
+    position: relative;
+    width: 22vw;
+    height: 65vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    margin: 0 1rem;
+}
+
+.card-box{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 40px;
+    display: block;
+    transition: transform 0.5s cubic-bezier(.22,1,.36,1), box-shadow 0.5s ease;
+    cursor: pointer;
+}
+
+.card-container:hover .card-box{
+    transform: scale(1.06);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.35);
+    z-index: 10;
+}
+
+.card-text{
+    color: #fff;
+    font-size: 32px;
+    font-weight: bold;
+    position: absolute;
+    left: 50%;
+    bottom: 2.5rem;
+    transform: translateX(-50%) translateY(0) scale(1);
+    text-align: center;
+    padding: 0 1rem;
+    line-height: 1.1;
+    text-shadow: 0 0 20px rgba(0, 0, 0, 1);
+    transform-origin: center center;
+    transition: transform 0.5s ease;
+    z-index: 11;
+    cursor: pointer;
+}
+
+.card-container:hover .card-text,
+.card-text:hover{
+    transform: translateX(-50%) translateY(-6px) scale(1.12);
+}

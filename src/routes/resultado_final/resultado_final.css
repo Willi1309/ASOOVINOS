@@ -1,0 +1,105 @@
+.winners-box{
+    display: flex;
+    flex-direction: row;
+}
+
+.winners-animals-box, .winners-exhibitor-box, .winners-breeder-box{
+    display: flex;
+    flex-direction: column;
+    margin: 5rem 0 0 2rem;    
+    background-color: #b7e9b7d8;
+    padding: 12px;
+    border-radius: 20px;
+}
+
+.title-winners-animals-box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.title-winners-animals-box > h3{
+    font-size: 28px;
+}
+
+.winners-animals-box2{
+    display: flex;
+    margin-top: 2vh;
+}
+
+.card_winner_animal_box, .card_breeder_box, .card_exhibitor_box{
+    width: 22rem;
+    height: 16rem;
+    margin: 14px;
+    border-radius: 20px;
+    background-color: var(--color-e8f7e8);
+    box-shadow: 0 0px 20px rgba(0,0,0,0.25);
+    transition: opacity 300ms ease, transform 300ms ease;
+}
+
+.card_breeder_box, .card_exhibitor_box{
+    height: 19rem;
+}
+
+.card-winner-num-inscripcion, .card-exhibitor-nombre, .card-breeder-nombre{
+    display: flex;
+    height: 7vh;
+    justify-content: center;
+    align-items: center;
+    color: var(--color-003b14);
+    margin-top: 12px;
+}
+
+.card-winner-header{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-winner-text-box, .card-exhibitor-text-box, .card-breeder-text-box{
+    background-color: var(--color-dark-text);
+    margin: 4px;
+    height: 2rem;
+    display: flex;
+    align-items: center;
+    width: fit-content;
+    padding: 12px;
+    border-radius: 10px;
+    justify-self: center;
+}
+
+.card-breeder-text-info, .card-exhibitor-text-info{
+    display: flex;
+    flex-direction: column;    
+    justify-content: center;
+    align-items: center;
+    margin-top: 12px;
+}
+
+.card-winner-text-info{
+    display: grid;
+    grid-template-columns: 2fr 1.3fr;
+}
+
+.title-sexo, .title-expositor, .title-criador{
+    display: flex;
+    justify-content: center;
+}
+.title-sexo-light, .title-expositor-light, .title-criador-light{
+    color: var(--color-003b14);
+}
+
+.title-sexo-dark, .title-expositor-dark, .title-criador-dark{
+    color: var(--color-e8f7e8)
+}
+
+@media screen and (max-width: 1600px){
+    .card_winner_animal_box, .card_breeder_box, .card_exhibitor_box{
+        width: 22rem;
+        margin: 6px;
+    }
+    .winners-animals-box, .winners-exhibitor-box, .winners-breeder-box{
+        margin: 5rem 0 0 .5rem;    
+    }
+}

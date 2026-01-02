@@ -1,0 +1,16 @@
+.selection-category-box-results{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 3rem;
+}
+.proceso-resultados-box{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    left: 50%;
+    bottom: 25%;
+    transform: translateX(-50%);
+    z-index: 1;
+}

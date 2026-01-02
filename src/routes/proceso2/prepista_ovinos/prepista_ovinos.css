@@ -1,0 +1,10 @@
+.prepista-box{
+    position: absolute;
+    display: flex;
+    top: 20%;
+    left: 50%;
+    bottom: 25%;
+    border-radius: 5px;
+    transform: translateX(-50%);
+    z-index: 1;
+}

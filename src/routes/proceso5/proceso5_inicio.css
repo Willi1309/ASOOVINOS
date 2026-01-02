@@ -1,0 +1,30 @@
+.proceso4-box{
+    flex-direction: column;
+}
+
+.title-proceso4{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.title-proceso4 > h3 {
+    font-size: 24px;
+    margin-top: 36px;
+}
+
+.proceso4-search{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 2rem;
+}
+
+@media screen and (max-width: 1600px){
+    .cards-judges-principal-box{
+        margin-top: 1rem;
+    }
+    .proceso4-search{
+        margin-top: .5rem;
+    }
+}
