@@ -9,21 +9,14 @@ module.exports = {
   rebuildConfig: {},
   makers: [
     {
-      name: '@electron-forge/maker-squirrel',
-      config: {},
-    },
-    {
-      name: '@electron-forge/maker-zip',
-      platforms: ['darwin'],
-    },
-    {
-      name: '@electron-forge/maker-deb',
-      config: {},
-    },
-    {
-      name: '@electron-forge/maker-rpm',
-      config: {},
-    },
+      name: '@electron-forge/maker-nsis',
+      config: {
+        // Configuración opcional para el instalador
+        oneClick: false, // Permite al usuario elegir dónde instalar
+        allowToChangeInstallationDirectory: true
+      }
+    }
+    // Borra o comenta el maker-squirrel si no lo necesitas
   ],
   plugins: [
     {

@@ -44,7 +44,6 @@ contextBridge.exposeInMainWorld('api', {
     getJueces: ()=> ipcRenderer.invoke('get-jueces'),
     getCriadores: () => ipcRenderer.invoke('get-criadores'),
     getExpositores: () => ipcRenderer.invoke('get-expositores'),
-    getCategorias: () => ipcRenderer.invoke('get-categorias'),
     getRazas: () => ipcRenderer.invoke('get-razas'),
     getCaprinos: () => ipcRenderer.invoke('get-caprinos'),
     getOvinos: () => ipcRenderer.invoke('get-ovinos'),

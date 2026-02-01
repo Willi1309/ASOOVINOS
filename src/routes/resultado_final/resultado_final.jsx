@@ -88,11 +88,11 @@ export default function Resultado_Final() {
                     <div className='winners-exhibitor-box'>
                         <div className='winners-exhibitor-box2'>
                             {expositor.length ===  0 ? (
-                                <div className={`text-table ${theme === 'light' ? 'text-table-light' : 'text-table-dark'}`}>Todavia no hay un expositor ganador</div>
+                                <div className={`text-no-exhibitor ${theme === 'light' ? 'text-no-exhibitor-light' : 'text-no-exhibitor-dark'}`}>Todavia no hay un expositor ganador</div>
                             ) : expositor.map((dato, index)=>(
                                 <div key={index}>
                                     <div className='title-expositor'>
-                                        <h2 className='title-expositor-light'>Criador</h2>
+                                        <h2 className='title-expositor-light'>Expositor</h2>
                                     </div>
                                     <div className='card_exhibitor_box'>
                                         <div className='card-exhibitor-header'>
@@ -125,7 +125,7 @@ export default function Resultado_Final() {
                     <div className='winners-breeder-box'>
                         <div className='winners-breeder-box2'>
                             {criador.length ===  0 ? (
-                                <div className={`text-table ${theme === 'light' ? 'text-table-light' : 'text-table-dark'}`}>Todavia no hay un criador ganador</div>
+                                <div className={`text-no-breeder ${theme === 'light' ? 'text-no-breeder-light' : 'text-no-breeder-dark'}`}>Todavia no hay un criador ganador</div>
                             ) : criador.map((dato, index)=>(
                                 <div key={index}>
                                     <div className='title-criador'>
@@ -165,7 +165,7 @@ export default function Resultado_Final() {
                         </div>
                         <div className='winners-animals-box2'>
                             {animales.length ===  0 ? (
-                                <div className={`text-table ${theme === 'light' ? 'text-table-light' : 'text-table-dark'}`}>Todavia no hay ganadores</div>
+                                <div className={`no-winners-text ${theme === 'light' ? 'no-winners-text-light' : 'no-winners-text-dark'}`}>Todavia no hay ganadores</div>
                             ) : animales.map((animal, index)=>(
                                 <div key={index}>
                                     <div className='title-sexo'>

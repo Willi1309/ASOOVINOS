@@ -3,7 +3,7 @@ import SweetAlert2 from "react-sweetalert2";
 import './cards_animal.css'
 
 export default function Cards_Animal({numero_inscripcion, sexo, raza, tatuaje, arete, expositor, criador, puntuacion = 0, onScore = () => {}}){
-    const [puntuacionLocal, setPuntuacionLocal] = useState(puntuacion)
+    const [puntuacionLocal, setPuntuacionLocal] = useState(puntuacion === 0 ? '' : String(puntuacion))
     const [swalProps, setSwalProps] = useState({
         show: false,
         title: '',
@@ -11,15 +11,37 @@ export default function Cards_Animal({numero_inscripcion, sexo, raza, tatuaje, a
     })
 
     useEffect(() => {
-        setPuntuacionLocal(puntuacion)
+        setPuntuacionLocal(puntuacion === 0 ? '' : String(puntuacion))
     }, [puntuacion])
 
     const handlePuntuacion = (e) => {
-        const value = parseInt(e.target.value, 10);
-        if (!isNaN(value) && value >= 0 && value <= 10) {
-            setPuntuacionLocal(value);
+        let raw = e.target.value;
+
+        if (raw === "") {
+            setPuntuacionLocal('');
+            return;
         }
-    }
+
+        if (/^0+[1-9]/.test(raw)) {
+            raw = raw.replace(/^0+/, '');
+        }
+
+        const regex = /^\d+(\.\d{0,2})?$/;
+        if (!regex.test(raw)) {
+            return;
+        }
+
+        const value = parseFloat(raw);
+        if (isNaN(value)) return;
+
+        if (value > 10) {
+            setPuntuacionLocal('10');
+            e.target.value = '10';
+            return;
+        }
+
+        setPuntuacionLocal(raw);
+    };
 
     const handleVerMasClick = () => {
         setSwalProps(prev => ({ ...prev, show: true, didClose: closeAlert }))
@@ -34,7 +56,8 @@ export default function Cards_Animal({numero_inscripcion, sexo, raza, tatuaje, a
     }
 
     const confirmar = () => {
-        onScore(puntuacionLocal)
+        const numeric = puntuacionLocal === '' ? 0 : parseFloat(puntuacionLocal);
+        onScore(isNaN(numeric) ? 0 : numeric)
         setSwalProps(prev => ({ ...prev, show: false }))
     }
 
@@ -76,7 +99,15 @@ export default function Cards_Animal({numero_inscripcion, sexo, raza, tatuaje, a
                     <p>Elija una calificacion entre 0 y 10</p>
                     <div>
                         <p>Puntuacion:</p>
-                        <input type="number" min={0} max={10} value={puntuacionLocal} onChange={handlePuntuacion}/>
+                        <input
+                            type="number"
+                            step="1"
+                            min={0}
+                            max={10}
+                            value={puntuacionLocal}
+                            onKeyDown={(e) => { if ((e.key === "ArrowUp" || e.key === "ArrowDown") && parseFloat(puntuacionLocal) >= 10) { e.preventDefault() } }}
+                            onChange={handlePuntuacion}
+                        />
                     </div>
                 </div>
                 <div>

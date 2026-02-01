@@ -108,27 +108,15 @@
     border-radius: 20px;
 }
 
-.proceso1-form-line4{
+.proceso1-form-line1, .proceso1-form-line2, .proceso1-form-line3, .proceso1-form-line4, .proceso1-form-line5{
     display: flex;
-    margin-top: 1%;
 }
 
-.proceso1-form-line2, 
-.proceso1-form-line3, 
-.proceso1-form-line1,
-.proceso1-form-line4,
 .proceso1-form-line5{
     display: flex;
     gap: 1rem;
     align-items: center;
     justify-content: center;
-}
-
-.proceso1-form-line5{
-    flex-direction: column;
-}
-
-.proceso1-form-line4, .proceso1-form-line5{
     margin-top: 2%;
 }
 
@@ -149,6 +137,9 @@
     border-radius: 20px;
     height: 40px;
     padding-left: 18px;
+    letter-spacing: .5px;
+    font-family: sans-serif, monospace;
+
 }
 
 .proceso1-nombre-apellido-input, 
@@ -163,15 +154,6 @@
     padding-left: 18px;
 }
 
-.proceso1-tatuaje-input{
-    margin: 0 0 0 1.4%;
-    height: 40px;
-    width: 49%;
-    border: none;
-    border-radius: 20px;
-    padding-left: 18px;
-}
-
 .proceso1-raza-input{
     margin-right: 1%;
     height: 40px;
@@ -181,12 +163,19 @@
 }
 
 .proceso1-inscripcion-input,
-.proceso1-arete-input{
+.proceso1-arete-input,
+.proceso1-tatuaje-input,
+.proceso1-nacimiento-input{
     margin: 2% 0 0 1%;
     height: 40px;
     border: none;
     border-radius: 20px;
     padding-left: 18px;
+    color: rgb(122, 122, 122);
+}
+
+.dropdown-razas{
+    margin: 2% 0 0 1%;
 }
 
 
@@ -196,13 +185,10 @@
 .proceso1-correo-input,
 .proceso1-inscripcion-input,
 .proceso1-arete-input,
-.proceso1-razas-input{
-    width: 48%;
-}
-
+.proceso1-razas-input,
+.proceso1-tatuaje-input,
 .proceso1-nacimiento-input{
-    width: 49%;
-    margin-right: .5%;
+    width: 48%;
 }
 
 .proceso1-ubicacion-input{
@@ -234,7 +220,6 @@
 
 .dropdown-razas{
     width: 48%;
-    margin: 0% 0% 0% 1%;
 }
 
 .dropdown .dropdown-btn{

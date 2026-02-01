@@ -100,7 +100,7 @@ export default function Juzgamiento_Supremo_Proceso7(){
             </div>
             <div className='proceso4-box'>
                 <div className='title-proceso4'>
-                    <h2 className={`title-text ${theme === 'light' ? 'title-text-light' : 'title-text-dark'}`}>Votacion de {juezSeleccionado.especie === 1 ? 'Caprinos' : 'Ovinos'}</h2>
+                    <h2 className={`title-text ${theme === 'light' ? 'title-text-light' : 'title-text-dark'}`}>Votacion General</h2>
                 </div>
                 <div className='proceso4-box-mid-vote'>
                     <div className='proceso4-search'>

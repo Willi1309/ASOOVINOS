@@ -40,7 +40,6 @@ electron.contextBridge.exposeInMainWorld("api", {
   getJueces: () => electron.ipcRenderer.invoke("get-jueces"),
   getCriadores: () => electron.ipcRenderer.invoke("get-criadores"),
   getExpositores: () => electron.ipcRenderer.invoke("get-expositores"),
-  getCategorias: () => electron.ipcRenderer.invoke("get-categorias"),
   getRazas: () => electron.ipcRenderer.invoke("get-razas"),
   getCaprinos: () => electron.ipcRenderer.invoke("get-caprinos"),
   getOvinos: () => electron.ipcRenderer.invoke("get-ovinos"),

@@ -82,15 +82,22 @@
     grid-template-columns: 2fr 1.3fr;
 }
 
-.title-sexo, .title-expositor, .title-criador{
+.title-sexo, .text-no-exhibitor, .text-no-breeder, .no-winners-text{
     display: flex;
     justify-content: center;
 }
-.title-sexo-light, .title-expositor-light, .title-criador-light{
+
+.text-no-exhibitor, .text-no-breeder, .no-winners-text{
+    font-weight: bold;
+    font-size: 20px;
+    text-align: center;
+    color: var(--color-003b14);
+}
+.title-sexo-light{
     color: var(--color-003b14);
 }
 
-.title-sexo-dark, .title-expositor-dark, .title-criador-dark{
+.title-sexo-dark{
     color: var(--color-e8f7e8)
 }
 

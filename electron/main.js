@@ -14,7 +14,6 @@ const initialDbPath = app.isPackaged
 if (!fs.existsSync(dbPath)) {
     try {
         console.log('Copiando base de datos inicial a:', dbPath);
-        // Asegúrate de que la carpeta de destino existe
         if (!fs.existsSync(userDataPath)) {
             fs.mkdirSync(userDataPath, { recursive: true });
         }
@@ -48,7 +47,7 @@ function createWindow() {
 	win = new BrowserWindow({
 		minWidth: 1600,
 		minHeight: 900,
-		icon: path.join(process.env.VITE_PUBLIC, 'asoovinos.svg'),
+		icon: path.join(process.env.VITE_PUBLIC, 'favicon-256x256.png'),
 		webPreferences: {
 	  		preload: path.join(__dirname, 'preload.js'),
 	  		nodeIntegration: false,
@@ -290,8 +289,9 @@ ipcMain.handle('registrar-raza', async (__,data)=>{
 				error: 'Database not connected'
 			}
 		}
-		const query = 'insert into raza (nombre, especie) values (?, ?)'
+		const query = 'insert into razas (nombre, id_especie) values (?, ?)'
 		const statement = db.prepare(query)
+		console.log(data.especie)
 		const result = statement.run(data.nombre, data.especie)
 		return {
 			success: true,
@@ -469,6 +469,12 @@ ipcMain.handle('registrar-animal', async (_,data) => {
 			return {
 				success: false,
 				error: 'Database not connected'
+			}
+		}
+		if(data.categoria === "Es menor"){
+			return {
+				success: false,
+				error: "Es menor",
 			}
 		}
 		const query = 'insert into animales (expositor, criador, categoria, numero_inscripcion, especie, sexo, tatuaje, fecha_nacimiento, arete, raza) values (?,?,?,?,?,?,?,?,?,?)'
